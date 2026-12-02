@@ -21,6 +21,9 @@ collectors/
 # setup.sh 默认把 Python 依赖装进项目内的 .venv（见 setup.sh 的虚拟环境分支）
 .venv/
 
+# 本地 Playwright 浏览器二进制（体积大，不入库）
+.pw-browsers/
+
 # Docker
 docker/data/
 
